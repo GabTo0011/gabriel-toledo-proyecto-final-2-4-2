@@ -1,0 +1,101 @@
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with a newline
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# --- Visual Studio Code ---
+.vscode/
+*.code-workspace
+.history/
+.ionide/
+.ruff_cache/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.manifest
+*.spec
+
+# --- Entornos Virtuales y Dependencias ---
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+Pipfile.lock
+
+# --- Ciencia de Datos ---
+# Archivos de datos locales y sets de entrenamiento
+*.csv
+*.xlsx
+*.parquet
+*.h5
+*.feather
+*.pkl
+*.sqlite
+*.db
+data/
+output/
+
+# Logs y bases de datos
+*.log
+*.sqlite3
+
+# Cuadernos Jupyter y artefactos
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb
+**/htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# --- Archivos de configuracion sensibles ---
+*.key
+*.pem
+*.crt
+*.env
+.secrets
+secrets.yaml
+config.json
